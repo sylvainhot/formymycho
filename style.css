@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    width:600px;
+    max-width:90%;
+    background:#1e293b;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.progress-box{
+    width:100%;
+    height:20px;
+    background:#334155;
+    border-radius:20px;
+    overflow:hidden;
+    margin:25px 0;
+}
+
+#progress{
+    width:0%;
+    height:100%;
+    background:#ff4d8d;
+    transition:.3s;
+}
+
+#status{
+    color:#cbd5e1;
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+    margin:10px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:first-of-type{
+    background:#ff4d8d;
+    color:white;
+}
+
+button:last-of-type{
+    background:#475569;
+    color:white;
+}
+
+#result{
+    margin-top:20px;
+    font-size:18px;
+}
